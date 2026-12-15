@@ -1,311 +1,315 @@
 body {
-    margin: 0;
-    background-color: rgb(30, 25, 51);
+  margin: 0;
+  background-color: rgb(161, 189, 228);
 }
 
 p {
-    color: rgb(255,255,255);
-    ;
-    width: 100%;
+  color: rgb(255, 255, 255);
+  ;
+  width: 100%;
 }
 
+img {
+  width: 200px;
 
+}
 
 ul {
-    margin: 0px;
-    padding: 20px;
-    background-color: rgb(36, 36, 78);
-    overflow: hidden;
-    list-style-type: none;
+  margin: 0px;
+  padding: 20px;
+  background-color: rgb(57, 79, 119);
+  overflow: hidden;
+  list-style-type: none;
 }
 
 ul li {
-    float: left;
-    width: 200px;
+  float: left;
+  width: 200px;
 }
 
 ul li a {
-    color: rgb(253, 253, 253);
-    font-weight: bold;
-    text-decoration: none;
-    height:20px;
-    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  text-decoration: none;
 }
 
 footer {
-    position: fixed;
-    bottom: 0;
-    margin: 0px;
-    padding: 20px;
-    background-color: rgb(30, 25, 51);
-    color: rgb(0, 0, 0);
-    width: 100%;
-    text-align: center;
+  position: fixed;
+  bottom: 0;
+  margin: 0px;
+  padding: 20px;
+  background-color: rgb(57, 79, 119);
+  color: rgb(0, 0, 0);
+  width: 100%;
+  text-align: center;
+}
+
+table,
+th,
+td {
+  border: 1px solid black;
+  border-collapse: collapse;
 }
 
 ul li img {
-    width: 75px;
-    height: 75px;
-
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  float: left;
+  margin: right 15px;
 }
 
 ul li a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
-form {
-    width: 200px;
 
-
-}
-h1{
-    Color: white;
-    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-}
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  background-color: #f3f4f6;
-  color: #1f2937;
-  padding: 36px 20px;
-  display: flex;
-  justify-content: center;
-  -webkit-font-smoothing: antialiased;
-}
-
-.container {
+.jocs {
+  position: fixed;
+  left: 20;
+  margin: 0px;
+  padding: 20px;
   width: 100%;
-  max-width: 560px;
+  text-align: left;
 }
 
-/* Cabecera superior fuera de la tarjeta */
-.header-text {
-  margin-bottom: 18px;
+label{
+height:20px;
+width:20px;
 }
-
-.header-text h1 {
-  font-size: 23px;
-  font-weight: 700;
-  color: #111827;
-  margin-bottom: 6px;
-  letter-spacing: -0.01em;
-}
-
-.header-text p {
-  font-size: 12.5px;
-  color: #6b7280;
-  line-height: 1.4;
-}
-
-/* Tarjeta blanca contenedora */
-.form-card {
-  background-color: #ffffff;
-  padding: 22px 24px 24px 24px;
-  border-radius: 8px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
-}
-
-/* Fieldsets principales */
-fieldset.main-fieldset {
-  border: 1px solid #d1d5db;
-  border-radius: 6px;
-  padding: 16px 18px 18px 18px;
-  margin-bottom: 20px;
-}
-
-fieldset.main-fieldset > legend {
-  color: #dc3522;
-  font-weight: 700;
-  font-size: 13.5px;
-  padding: 0 6px;
-  margin-left: -2px;
-}
-
-/* Fieldset interior de radio buttons */
-fieldset.inner-fieldset {
-  border: 1px solid #d1d5db;
-  border-radius: 6px;
-  padding: 11px 14px 12px 14px;
-  margin-top: 16px;
-  margin-bottom: 16px;
-}
-
-fieldset.inner-fieldset > legend {
-  color: #1f2937;
-  font-weight: 700;
-  font-size: 12.5px;
-  padding: 0 6px;
-  margin-left: -2px;
-}
-
-/* Espaciado entre campos */
-.form-group {
-  margin-bottom: 14px;
-}
-
-.form-group:last-child {
-  margin-bottom: 0;
+form {
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
 }
 
 label {
-  display: block;
-  font-size: 12.5px;
-  font-weight: 700;
-  color: #1f2937;
-  margin-bottom: 5px;
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333333;
 }
 
-/* Inputs, Select y Textarea */
-input[type="text"],
-input[type="email"],
-input[type="tel"],
-select,
-textarea {
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+
+.boto {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition:0.3s ease;
+}
+
+
+.boto:hover {
+    background-color: #0056b3;
+}
+
+
+.boto:active {
+    transform: scale(0.98);
+}
+.Consoles{
+  position: fixed;
+  left: 20;
+  margin: 30px;
+  padding: 20px;
   width: 100%;
-  padding: 8px 11px;
-  border: 1px solid #9ca3af;
-  border-radius: 5px;
-  font-size: 13px;
-  font-family: inherit;
-  color: #1f2937;
-  background-color: #ffffff;
-  transition: border-color 0.15s ease;
+  text-align: center;
 }
 
-input[type="text"],
-input[type="email"],
-input[type="tel"],
-select {
-  height: 36px;
+
+/* Contenedor principal de la tarjeta */
+.Targeta_producte {
+    width: 260px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-input::placeholder,
-textarea::placeholder {
-  color: #9ca3af;
-  font-size: 12.5px;
+.Targeta_producte:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
 }
 
-input:focus,
-select:focus,
-textarea:focus {
-  outline: none;
-  border-color: #ff6200;
+/* Imagen del producto */
+.Targeta_producte img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
 }
 
-/* Flecha personalizada exacta para el select */
-.select-wrapper {
-  position: relative;
+/* Contenedor interno para dar espacio alrededor del texto y el botón */
+.Targeta_producte .contingut {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
-select {
-  appearance: none;
-  -webkit-appearance: none;
-  -moz-appearance: none;
-  padding-right: 32px;
-  cursor: pointer;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23111827' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 11px center;
-  background-size: 13px;
+/* Nombre del producto */
+.Targeta_producte h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #333333;
 }
 
-/* Textarea con esquina de redimensionado visible */
-textarea {
-  resize: vertical;
-  min-height: 92px;
-  line-height: 1.4;
+/* Precio del producto */
+.Targeta_producte .preu {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #007bff;
 }
 
-/* Radio buttons horizontales */
-.radio-group {
-  display: flex;
-  gap: 20px;
-  align-items: center;
+/* Botón con tu clase "boto" ajustado dentro de la tarjeta */
+.Targeta_producte .boto {
+    width: 100%;
+    padding: 10px;
+    margin-top: 4px;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
 }
 
-.radio-option {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-weight: 400;
-  font-size: 12.5px;
-  color: #374151;
-  cursor: pointer;
-  margin-bottom: 0;
+.Targeta_producte .boto:hover {
+    background-color: #0056b3;
 }
 
-.radio-option input[type="radio"] {
-  width: 14px;
-  height: 14px;
-  accent-color: #2563eb;
-  cursor: pointer;
-  margin: 0;
+.Targeta_producte .boto:active {
+    transform: scale(0.98);
 }
 
-/* Checkbox de política de privacidad */
-.checkbox-group {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  margin-top: 2px;
-  margin-bottom: 22px;
+/* Contenedor principal que alinea los 3 bloques en horizontal y los centra */
+.seccio-botiga {
+    display: flex;
+    justify-content: center;       /* Centra los 3 bloques en el medio de la pantalla */
+    align-items: flex-start;       /* Alinea todos los títulos arriba a la misma altura */
+    gap: 30px;                     /* Espacio de separación entre bloque y bloque */
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+    flex-wrap: wrap;               /* Si la pantalla es pequeña, baja los bloques ordenadamente */
 }
 
-.checkbox-group input[type="checkbox"] {
-  width: 13px;
-  height: 13px;
-  border: 1px solid #9ca3af;
-  border-radius: 3px;
-  cursor: pointer;
-  margin: 0;
+/* Cada uno de los 3 bloques individuales */
+.bloc-categoria {
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;                     /* Espacio entre el título (Jocs/Consoles/Cascos) y su tarjeta */
 }
 
-.checkbox-group label {
-  font-weight: 700;
-  font-size: 12.5px;
-  color: #1f2937;
-  margin-bottom: 0;
-  cursor: pointer;
+/* Título superior de cada bloque */
+.titol-categoria {
+    margin: 0;
+    padding-bottom: 8px;
+    font-size: 24px;
+    color: #222222;
+    text-align: center;
+    border-bottom: 2px solid #007bff; /* Línea decorativa opcional debajo del título */
 }
 
-/* Fila inferior de botones */
-.button-group {
-  display: flex;
-  justify-content: flex-end;
-  gap: 10px;
+/* Diseño común de las tarjetas dentro de cada bloque */
+.Targeta_producte, .Consoles, .Cascos {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    padding: 16px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-button {
-  padding: 9px 16px;
-  font-size: 12.5px;
-  font-weight: 700;
-  border-radius: 5px;
-  cursor: pointer;
-  font-family: inherit;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
+.Targeta_producte:hover, .Consoles:hover, .Cascos:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
 }
 
-.btn-reset {
-  background-color: #ffffff;
-  color: #ff6200;
-  border: 1.5px solid #ff6200;
+/* Nombre del producto dentro de la tarjeta */
+.Targeta_producte h3, .Consoles h3, .Cascos h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #333333;
 }
 
-.btn-reset:hover {
-  background-color: #fff7ed;
+/* Imagen del producto */
+.Targeta_producte img, .Consoles img, .Cascos img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
 }
 
-.btn-submit {
-  background-color: #ff6200;
-  color: #ffffff;
-  border: 1.5px solid #ff6200;
+/* Precio */
+.Targeta_producte .preu, .Consoles .preu, .Cascos .preu {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #007bff;
 }
 
-.btn-submit:hover {
-  background-color: #e55800;
-  border-color: #e55800;}
+/* Botón (enlace <a>) */
+.Targeta_producte .boto, .Consoles .boto, .Cascos .boto {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: #007bff;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.Targeta_producte .boto:hover, .Consoles .boto:hover, .Cascos .boto:hover {
+    background-color: #0056b3;
+}
+
