@@ -1,59 +1,77 @@
 <!DOCTYPE html>
 <html lang="ca">
-
 <head>
-    <meta charset="UTF-8">
-    <title>NexusGames - Inici</title>
-    <link rel="stylesheet" href="../css/styles.css">
-
+  <meta charset="UTF-8">
+  <title>NexusGames - Inici</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
 
-    <header>
-        <ul>
-            <h1>NexusGames</h1>
+  <header class="capcalera">
+    <div class="barra-superior">
+      <a href="index.html" class="marca">Nexus<span>Games</span></a>
+      <a href="pages/cistell.html" class="enllac-cistell">Cistell (2)</a>
+    </div>
+    <nav class="menu-navegacio">
+      <ul class="llista-menu">
+        <li><a href="index.html" class="actiu">Inici</a></li>
+        <li><a href="pages/productes.html">Productes</a></li>
+        <li><a href="pages/contacte.html">Contacta'ns</a></li>
+      </ul>
+    </nav>
+  </header>
 
-            <li><a href="./index.html">Inici</a></li>
-            <li><a href="pages\productes.html">Productes</a></li>
-            <li><a href="pages\contacte.html">Contacte</a></li>
-            <li><a href="pages\cistell.html">Cistell</a></li>
-        </ul />
-    </header>
-
-
-    <section class="banner">
-        <h2>Benvingut a la millor botiga de videojocs</h2>
-        <p>Descobreix els nous llançaments al millor preu.</p>
-        <a href="jocs.html" class="boto">Veure tots els jocs</a>
+  <main class="contenidor-principal">
+    <section class="pancarta-principal">
+      <span class="etiqueta-oferta">Setmana del gaming</span>
+      <h1>Descobreix els nous llançaments al millor preu</h1>
+      <p>Fins a un 30% de descompte en consoles i videojocs seleccionats.</p>
+      <a href="pages/productes.html" class="boto-primari boto-pancarta">Veure tots els jocs</a>
     </section>
 
+    <div class="barra-avantatges">
+      <span>Enviament gratuït des de 50 €</span>
+      <span>Garantia de 3 anys</span>
+      <span>Devolució en 30 dies</span>
+    </div>
 
-    <main class="contenidor">
-        <h2>Jocs Destacats</h2>
-
-        <div class="graella">
-            <div class="targeta">
-
-                <h3>Kingdom Hearts</h3>
-                <img src="/images\kh1.webp">
-                <p class="preu">20€</p>
-                <a href="cistell.html" class="boto">Afegir al cistell</a>
-            </div>
-
-            <div class="targeta">
-                <img src="/images\ps5.jpg"
-                    alt="Joc 2">
-                <h3>PlayStation 5</h3>
-                <p class="preu">650€</p>
-                <a href="cistell.html" class="boto">Afegir al cistell</a>
-            </div>
+    <h2 class="seccio-titol">Jocs i Consoles Destacats</h2>
+    <div class="graella-productes">
+      <article class="targeta-producte">
+        <div>
+          <div class="contenidor-imatge">
+            <img src="images/kh1.webp" alt="Kingdom Hearts">
+          </div>
+          <p class="categoria-petita">PlayStation 2 · RPG</p>
+          <h3 class="nom-producte">Kingdom Hearts</h3>
         </div>
-    </main>
+        <div>
+          <p class="preu-producte">20 €</p>
+          <button class="boto-primari">Afegir al cistell</button>
+        </div>
+      </article>
 
-    <footer>
-        <p>&copy; 2026 Daniel Morales - Tots els drets reservats</p>
-    </footer>
+      <article class="targeta-producte">
+        <div>
+          <div class="contenidor-imatge">
+            <img src="images/ps5.jpg" alt="PlayStation 5">
+          </div>
+          <p class="categoria-petita">Sony · Consola</p>
+          <h3 class="nom-producte">PlayStation 5</h3>
+        </div>
+        <div>
+          <p class="preu-producte">500 €</p>
+          <button class="boto-primari">Afegir al cistell</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="peu-pagina">
+    <div class="peu-contingut">
+      © 2026 Daniel Morales · Tots els drets reservats
+    </div>
+  </footer>
+
 </body>
-
 </html>

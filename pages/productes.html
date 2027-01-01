@@ -1,46 +1,71 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    </title>
-    </title>
-    <link rel="stylesheet" href="../css/styles.css">
+  <meta charset="UTF-8">
+  <title>NexusGames - Productes</title>
+  <link rel="stylesheet" href="../css/styles.css">
 </head>
-
 <body>
 
-    <ul>
-        <li>
-
-        </li>
+  <header class="capcalera">
+    <div class="barra-superior">
+      <a href="../index.html" class="marca">Nexus<span>Games</span></a>
+      <a href="cistell.html" class="enllac-cistell">Cistell (2)</a>
+    </div>
+    <nav class="menu-navegacio">
+      <ul class="llista-menu">
         <li><a href="../index.html">Inici</a></li>
-        <li><a href="./pages\productes.html">Productes</a></li>
-        <li><a href=".pages\contacte.html">contacte</a></li>
-        <li><a href="pages\cistell.html">Cistell</a></li>
-    </ul>
-    <div class="Jocs">
+        <li><a href="productes.html" class="actiu">Productes</a></li>
+        <li><a href="contacte.html">Contacta'ns</a></li>
+      </ul>
+    </nav>
+  </header>
 
-        <h1>Jocs</h1>
+  <main class="contenidor-principal">
+    <h1 class="titol-pagina">Jocs</h1>
+    <p class="subtitol-pagina">Tria les millors aventures per a la teva col·lecció.</p>
 
-        <div class="Targeta_producte">
-        <h3>Kingdom Hearts</h3>
-        <img src="/images/kh1.webp" alt="Joc 1">
-        <p class="preu">20€</p>
-        <a href="cistell.html" class="boto">Afegir al cistell</a>
-
+    <div class="graella-productes">
+      <article class="targeta-producte">
+        <div>
+          <div class="contenidor-imatge">
+            <img src="../images/kh1.webp" alt="Kingdom Hearts">
+          </div>
+          <p class="categoria-petita">SquareSoft · Aventura</p>
+          <h3 class="nom-producte">Kingdom Hearts</h3>
+        </div>
+        <div>
+          <p class="preu-producte">20 €</p>
+          <button class="boto-primari">Afegir al cistell</button>
+        </div>
+      </article>
     </div>
-        <h1>Consoles</h1>
-    <div class="Consoles">
-        <h3>PlayStation 5</h3>
-        <img src="/images/ps5.jpg">
-        <p class="preu">650€</p>
-        <a href="cistell.html" class="boto">Afegir al cistell</a>
+
+    <h1 class="titol-pagina">Consoles</h1>
+    <p class="subtitol-pagina">Potència de nova generació al teu menjador.</p>
+
+    <div class="graella-productes">
+      <article class="targeta-producte">
+        <div>
+          <div class="contenidor-imatge">
+            <img src="../images/ps5.jpg" alt="PlayStation 5">
+          </div>
+          <p class="categoria-petita">Sony · 825 GB SSD</p>
+          <h3 class="nom-producte">PlayStation 5</h3>
+        </div>
+        <div>
+          <p class="preu-producte">650 €</p>
+          <button class="boto-primari">Afegir al cistell</button>
+        </div>
+      </article>
     </div>
+  </main>
+
+  <footer class="peu-pagina">
+    <div class="peu-contingut">
+      © 2026 Daniel Morales · Tots els drets reservats
+    </div>
+  </footer>
+
 </body>
-
-<footer>
-    <p>&copy; 2026 Daniel Morales - Tots els drets reservats</p>
-</footer>
-
 </html>

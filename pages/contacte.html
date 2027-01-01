@@ -1,41 +1,71 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    </title>
-    </title>
-    <link rel="stylesheet" href="../css/styles.css">
+  <meta charset="UTF-8">
+  <title>NexusGames - Contacta'ns</title>
+  <link rel="stylesheet" href="../css/styles.css">
 </head>
-
 <body>
 
-     <header>
-        <ul>
-            <h1>NexusGames</h1>
+  <header class="capcalera">
+    <div class="barra-superior">
+      <a href="../index.html" class="marca">Nexus<span>Games</span></a>
+      <a href="cistell.html" class="enllac-cistell">Cistell (2)</a>
+    </div>
+    <nav class="menu-navegacio">
+      <ul class="llista-menu">
+        <li><a href="../index.html">Inici</a></li>
+        <li><a href="productes.html">Productes</a></li>
+        <li><a href="contacte.html" class="actiu">Contacta'ns</a></li>
+      </ul>
+    </nav>
+  </header>
 
-            <li><a href="../index.html">Inici</a></li>
-            <li><a href="pages\productes.html">Productes</a></li>
-            <li><a href="pages\contacte.html">Contacte</a></li>
-            <li><a href="pages\cistell.html">Cistell</a></li>
-        </ul />
-    </header>
-    <form action="#" method="post">
-        <label for="nom">Nom complet</label>
-        <input type="text" id="nom" name="nom" placeholder="Escriu el teu nom" required>
+  <main class="contenidor-principal">
+    <div class="formulari-contacte">
+      <div>
+        <h1 class="titol-pagina">Contacta'ns</h1>
+        <p class="subtitol-pagina">Tens algun dubte sobre un joc o una comanda? Escriu-nos i et respondrem en 24 hores.</p>
+      </div>
 
-        <label for="email">Correu electronic</label>
-        <input type="email" id="email" name="email" placeholder="nom@exemple.com" required>
-        
-        <label for="Assumpte">Assumpte</label>
-        <input type="Assumpte" id="Assumpte" name="Assumpte" placeholder="Motiu del Missatge" required>
+      <form action="#" method="post">
+        <div class="bloc-formulari">
+          <h2 class="titol-bloc">Les teves dades</h2>
+          <div class="camp-formulari">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" required>
+          </div>
+          <div class="camp-formulari">
+            <label for="correu">Correu electrònic</label>
+            <input type="email" id="correu" name="correu" required>
+          </div>
+        </div>
 
-        <label for="missatge">Missatge</label>
-        <textarea id="missatge" name="missatge" placeholder="Escriu el teu missatge" required></textarea>
+        <div class="bloc-formulari">
+          <h2 class="titol-bloc">La teva consulta</h2>
+          <div class="camp-formulari">
+            <label for="assumpte">Assumpte</label>
+            <input type="text" id="assumpte" name="assumpte" placeholder="Consulta sobre comanda o producte">
+          </div>
+          <div class="camp-formulari">
+            <label for="missatge">Missatge</label>
+            <textarea id="missatge" name="missatge" rows="4" placeholder="Explica'ns en què et podem ajudar..." required></textarea>
+          </div>
+        </div>
 
-        <button type="submit">Enviar missatge</button>
-    </form>
+        <div class="accions-formulari">
+          <button type="reset" class="boto-secundari">Esborra-ho tot</button>
+          <button type="submit" class="boto-primari" style="width: auto;">Envia el missatge</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="peu-pagina">
+    <div class="peu-contingut">
+      © 2026 Daniel Morales · Tots els drets reservats
+    </div>
+  </footer>
+
 </body>
-    <footer>
-        <p>&copy; 2026 Daniel Morales - Tots els drets reservats</p>
-    </footer>
+</html>
